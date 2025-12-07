@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Analyzer PRO Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>🎧 Real-Time Emotion Analyzer PRO</h1>
+
+<button id="startBtn">Start Streaming</button>
+
+<div id="grid">
+    <div class="card">
+        <h2>Transcript</h2>
+        <div id="transcript" class="box"></div>
+    </div>
+
+    <div class="card">
+        <h2>Translation (English)</h2>
+        <div id="translation" class="box"></div>
+    </div>
+
+    <div class="card">
+        <h2>Emotion</h2>
+        <div id="emotion" class="value">--</div>
+    </div>
+
+    <div class="card">
+        <h2>Sentiment Score</h2>
+        <div id="sentiment" class="value">--</div>
+    </div>
+</div>
+
+<h2>📈 Sentiment Timeline</h2>
+<canvas id="sentChart"></canvas>
+
+<h2>📝 Call Summary</h2>
+<div id="summary" class="box"></div>
+
+<h2>💡 Agent Recommendations</h2>
+<div id="suggestion" class="box"></div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

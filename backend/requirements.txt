@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers==4.36.2
+torch
+librosa
+numpy
+pydub
+soundfile
+sentencepiece
+python-multipa
